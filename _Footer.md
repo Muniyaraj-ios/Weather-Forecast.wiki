@@ -12,4 +12,38 @@
 * Users can search for weather details in other cities.
 * The application fetches and displays the current weather and a five-day forecast for the selected city.
 
+# **Implementation**
+
+## Technologies Used
+
+* SwiftUI: The user interface is implemented using SwiftUI, providing a declarative and modern approach to UI development.
+* OpenWeatherMap API: The application uses the OpenWeatherMap Open Source API to fetch real-time weather data.
+
+## User Interface
+
+* The application features an intuitive user interface with a modern design.
+* Users can easily search for other cities and view weather details.
+
+## Networking
+
+* Networking requests to the OpenWeatherMap API are handled to fetch weather data.
+* The application manages API keys securely for authenticating requests.
+
+## Data Processing
+
+* The fetched data is processed to extract relevant information for display.
+* Temperature units are converted based on user preferences.
+
+## Error Handling
+
+* The application includes robust error handling mechanisms for network failures or API errors.
+* Users are provided with informative messages in case of issues.
+
+## Screenshots
+
+## Conclusion
+
+* Summarize the key features and technologies used in the Weather Forecast Application.
+
+
 
