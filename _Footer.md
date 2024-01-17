@@ -1,3 +1,8 @@
+
+## Overview
+
+The Weather Forecast Application provides users with current location weather information, a five-day forecast, and the ability to search for weather details in other cities. The application is built using native components and integrates with the OpenWeatherMap Open Source API for fetching weather data, including temperature, weather conditions, and icons.
+
 # **Features**
 
 ### Current Location Weather
@@ -11,6 +16,9 @@
 ### City Search
 * Users can search for weather details in other cities.
 * The application fetches and displays the current weather and a five-day forecast for the selected city.
+
+### Native Integration
+* The application is built using native components, avoiding third-party libraries for core functionality.
 
 # **Implementation**
 
